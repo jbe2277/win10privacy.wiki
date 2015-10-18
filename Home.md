@@ -32,3 +32,34 @@ The topic general provides some important settings.
 #### 2.2. Feedback & diagnostics
 Here are the settings that define how much telemetry data is send to Microsoft.
 > Settings > Privacy > General
+
+
+### 3. Windows Update 
+
+#### 3.1 Stability
+
+The Pro and better Windows versions allow you to defer upgrades. This way you do not get the feature updates immediately. The advantage is that you get them some month later when the newly introduced features are more mature and stable.
+
+> Settings > Update & security > Windows Update > Advanced Options
+
+Select `Defer upgrades`.
+
+
+#### 3.2 Peer to Peer
+
+Windows comes with a new peer to peer delivery system for Windows Updates. 
+
+> Settings > Update & security > Windows Update > Advanced Options
+
+Select `Choose how updates are delivered`.
+
+The feature is enabled by default. It makes sense to activate this feature for the local network. The second option allows the peer to peer delivery with PCs on the Internet. This option produces unnecessary upload traffic on your internet connection.
+
+
+### 4. Wi-Fi
+
+> Settings > Network & Internet > Wi-Fi > Manage Wi-Fi Settings
+
+* `Connect to suggested open hotspots`: It is still dangerous when Windows connects automatically with unknown open hotspots.
+
+* `Connect to networks shared by my contacts`: This option allows your computer to connect into WiFi networks used by people in your contacts. Additionally, when you connect to a new WiFi network you can choose to share it with your contacts.
