@@ -1,4 +1,4 @@
-# Windows 10 Privacy Settings Overview
+## Windows 10 Privacy Settings Overview
 
 ### 1. Local Account or Microsoft Account
 
