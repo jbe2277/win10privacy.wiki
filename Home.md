@@ -62,4 +62,4 @@ The feature is enabled by default. It makes sense to activate this feature for t
 
 * `Connect to suggested open hotspots`: It is still dangerous when Windows connects automatically with unknown open hotspots.
 
-* `Connect to networks shared by my contacts`: This option allows your computer to connect into WiFi networks used by people in your contacts. Additionally, when you connect to a new WiFi network you can choose to share it with your contacts.
+* `Connect to networks shared by my contacts`: This option allows your computer to connect with WiFi networks used by people in your contacts. Additionally, when you connect to a new WiFi network you can choose to share it with your contacts.
