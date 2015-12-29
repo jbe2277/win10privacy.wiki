@@ -56,7 +56,14 @@ Select `Choose how updates are delivered`.
 The feature is enabled by default. It makes sense to activate this feature for the local network. The second option allows the peer to peer delivery with PCs on the Internet. This option produces unnecessary upload traffic on your internet connection.
 
 
-### 4. Wi-Fi
+### 4. Windows Defender
+
+> Settings > Update & security > Windows Defender
+
+TODO: Setting about submitting of examples to Microsoft.
+
+
+### 5. Wi-Fi
 
 > Settings > Network & Internet > Wi-Fi > Manage Wi-Fi Settings
 
