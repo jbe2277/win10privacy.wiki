@@ -31,7 +31,7 @@ The topic general provides some important settings.
 
 #### 2.2. Feedback & diagnostics
 Here are the settings that define how much telemetry data is send to Microsoft.
-> Settings > Privacy > General
+> Settings > Privacy > Feedback & diagnostics
 
 
 ### 3. Windows Update 
@@ -60,7 +60,7 @@ The feature is enabled by default. It makes sense to activate this feature for t
 
 > Settings > Update & security > Windows Defender
 
-TODO: Setting about submitting of examples to Microsoft.
+* Consider to switch off `Automatic sample submission`
 
 
 ### 5. Wi-Fi
